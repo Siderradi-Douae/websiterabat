@@ -1,0 +1,249 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background: #f5f0e6;
+    color: #4b3b2a;
+}
+
+
+header {
+    background: #a67c52;
+    color: #fff8f0;
+    text-align: center;
+    padding: 90px 20px 30px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+
+header nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #a67c52;
+    padding: 10px 0;
+    z-index: 1000;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #fff8f0;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+    color: #d9c3a0;
+}
+
+
+section {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 60px 40px;
+    background: #f9f4ed;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(75, 59, 42, 0.2);
+    scroll-margin-top: 120px;
+}
+
+section h2 {
+    color: #7b5e3c;
+    border-bottom: 2px solid #d9c3a0;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.diaporama-fade {
+    width: 480px;
+    height: 260px;
+    margin: 30px auto;
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.diaporama-fade img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.monument {
+   background: #f4ede0;
+    border-left: 5px solid #7b5e3c;
+     border-radius: 8px; padding: 15px; 
+     margin-bottom: 20px;
+}
+
+.monument img {
+width: 550px; 
+height: 300px;
+border-radius: 10px;
+ margin: 15px 0; 
+  
+}
+
+
+button {
+    background: #7b5e3c;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #a67c52;
+}
+
+
+.carte-image {
+    width: 550px;
+    display: block;
+    margin: 30px auto;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(75, 59, 42, 0.3);
+    transition: width 0.3s;
+}
+
+.zoom {
+    width: 800px !important;
+}
+
+
+#histoire .intro {
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.event {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #f4ede0;
+    border-left: 5px solid #7b5e3c;
+    padding: 15px;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.event:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(75, 59, 42, 0.3);
+}
+
+.event img {
+    width: 120px;
+    border-radius: 10px;
+}
+
+.event-text h3 {
+    margin: 0 0 10px;
+    color: #7b5e3c;
+}
+
+.fun-fact {
+    background: #d9c3a0;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+
+.mini-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.mini-card {
+    width: 180px;
+    background: #f4ede0;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+     display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.mini-card img {
+    width: 100%;
+    height: 110px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.mini-card h4 {
+    margin: 10px 0;
+    color: #7b5e3c;
+    min-height: 50px;
+}
+
+.mini-card a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #7b5e3c;
+}
+
+.mini-card a:hover {
+    text-decoration: underline;
+}
+
+.monument img,
+.mini-card img {
+    transition: border 0.3s ease, transform 0.3s ease;
+}
+
+.monument img:hover,
+.mini-card img:hover {
+    border: 2px solid #7b5e3c;
+    transform: scale(1.05);
+}
+
+footer {
+    background: #a67c52;
+    color: #fff8f0;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
